@@ -38,6 +38,27 @@ README.md
 .gitignore
 ```
 
+## Dataset download (required)
+
+The raw IMDb dataset is **not included** in this repository due to its size. Download the original archive directly from Stanford:
+
+- [Dataset information and citation](https://ai.stanford.edu/~amaas/data/sentiment/)
+- [Download aclImdb_v1.tar.gz](https://ai.stanford.edu/~amaas/data/sentiment/aclImdb_v1.tar.gz)
+
+Create a folder named `data` in the repository root and save the archive there without renaming it:
+
+```text
+IMDb-Sentiment-Classification/
+├── data/
+│   └── aclImdb_v1.tar.gz
+├── sentiment_classification.ipynb
+├── requirements.txt
+├── reported_results/
+└── README.md
+```
+
+The notebook extracts the archive into `data/aclImdb/` when needed. Both the archive and extracted files are excluded from Git by `.gitignore`. Do not upload the `data/` folder through GitHub's web interface either.
+
 ## Run locally
 
 Use Python 3.10 (64-bit). The suggested dependency versions are for a compatible environment, not a recovered lockfile from the original experiment. Full training has not been rerun for this portfolio package.
