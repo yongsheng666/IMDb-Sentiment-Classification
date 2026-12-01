@@ -1,0 +1,3 @@
+Model,Accuracy,Precision,Recall,F1-score,ROC-AUC,Training Time (s),Prediction Time (s)
+TF-IDF + Logistic Regression,0.88588,0.884435,0.88776,0.886094,0.954951,0.360109,0.020517
+Pretrained GloVe + BiLSTM,0.85876,0.873428,0.83912,0.85593,0.937549,280.328075,13.69629
